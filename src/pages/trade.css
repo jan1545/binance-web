@@ -1,0 +1,36 @@
+﻿.trade-container {
+  padding: 20px;
+  color: #fff;
+  background: #111;
+  min-height: 100vh;
+}
+.trade-price {
+  font-size: 24px;
+  margin: 10px 0;
+}
+.orderbook {
+  margin: 20px 0;
+}
+.orderbook ul {
+  list-style: none;
+  padding: 0;
+}
+.orderbook li {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-family: monospace;
+}
+.buy {
+  background: #0f0;
+  padding: 10px;
+  margin-right: 10px;
+  border: none;
+  cursor: pointer;
+}
+.sell {
+  background: #f00;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}

@@ -1,0 +1,50 @@
+﻿import React from "react";
+import { Routes, Route, Link, Navigate } from "react-router-dom";
+
+// ---- PAGES (make sure these files exist in src/pages/) ----
+import Dashboard from "./pages/Dashboard.jsx";
+import Markets from "./pages/Markets.jsx";
+import Trade from "./pages/Trade.jsx";
+import Wallet from "./pages/Wallet.jsx";
+import Spot from "./pages/Spot.jsx";
+import Futures from "./pages/Futures.jsx";
+import Earn from "./pages/Earn.jsx";
+import KYC from "./pages/KYC.jsx";
+import Settings from "./pages/Settings.jsx";
+import Auth from "./pages/Auth.jsx";
+import Register from "./pages/Register.jsx";
+
+export default function App() {
+    return (
+        <div className="container" style={{ padding: 16 }}>
+            {/* Simple top nav so you can click around */}
+            <nav style={{ display: "flex", gap: 12, marginBottom: 16 }}>
+                <Link className="btn" to="/dashboard">Dashboard</Link>
+                <Link className="btn" to="/markets">Markets</Link>
+                <Link className="btn" to="/trade">Trade</Link>
+                <Link className="btn" to="/wallet">Wallet</Link>
+                <Link className="btn" to="/settings">Settings</Link>
+            </nav>
+
+            <Routes>
+                {/* Default landing goes to Dashboard */}
+                <Route path="/" element={<Navigate to="/dashboard" replace />} />
+
+                <Route path="/dashboard" element={<Dashboard />} />
+                <Route path="/markets" element={<Markets />} />
+                <Route path="/trade" element={<Trade />} />
+                <Route path="/wallet" element={<Wallet />} />
+                <Route path="/spot" element={<Spot />} />
+                <Route path="/futures" element={<Futures />} />
+                <Route path="/earn" element={<Earn />} />
+                <Route path="/kyc" element={<KYC />} />
+                <Route path="/settings" element={<Settings />} />
+                <Route path="/auth" element={<Auth />} />
+                <Route path="/register" element={<Register />} />
+
+                {/* Fallback */}
+                <Route path="*" element={<div className="panel">Not Found</div>} />
+            </Routes>
+        </div>
+    );
+}

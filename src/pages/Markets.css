@@ -1,0 +1,36 @@
+.markets-container {
+    padding: 20px;
+    background: #0b0e11;
+    color: #eaecef;
+    min-height: 100vh;
+}
+
+.markets-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #f0b90b;
+    /* Binance yellow */
+}
+
+.markets-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.markets-table th,
+.markets-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #1e2329;
+    text-align: left;
+}
+
+.change-up {
+    color: #0ecb81;
+    /* green */
+}
+
+.change-down {
+    color: #f6465d;
+    /* red */
+}

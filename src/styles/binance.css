@@ -1,0 +1,113 @@
+.markets-container {
+    padding: 20px;
+    background: #0b0e11;
+    color: #eaecef;
+    min-height: 100vh;
+}
+
+.markets-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #f0b90b;
+    /* Binance yellow */
+}
+
+.markets-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.markets-table th,
+.markets-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #1e2329;
+    text-align: left;
+}
+
+.change-up {
+    color: #0ecb81;
+    /* green */
+}
+
+.change-down {
+    color: #f6465d;
+    /* red */
+}
+
+/* ChartPanel – minimal layout; respects your theme tokens if present */
+.panel.chart-panel {
+    padding: 16px;
+    border: 1px solid var(--line, #2a2a2a);
+    border-radius: 12px;
+    background: var(--card, #111418);
+}
+
+.cp-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.cp-head h3 {
+    margin: 0;
+    font-weight: 700;
+}
+
+.cp-badge {
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .06);
+}
+
+.cp-badge.up {
+    color: var(--bx-green, #10c981);
+    background: rgba(16, 201, 129, .12);
+}
+
+.cp-badge.down {
+    color: var(--bx-red, #f64759);
+    background: rgba(246, 71, 89, .12);
+}
+
+.cp-body .muted {
+    opacity: .7;
+}
+
+.cp-body .error {
+    color: #f64759;
+}
+
+.cp-price {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 6px 0 14px;
+}
+
+.cp-price .unit {
+    font-size: 12px;
+    opacity: .6;
+    margin-left: 6px;
+}
+
+.cp-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cp-grid .label {
+    display: block;
+    font-size: 11px;
+    opacity: .6;
+}
+
+.cp-grid .val {
+    font-weight: 600;
+}

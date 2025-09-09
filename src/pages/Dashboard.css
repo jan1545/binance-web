@@ -1,0 +1,214 @@
+﻿/* Container */
+.dash {
+    padding: 12px 14px 100px;
+    background: #fff;
+    color: #111;
+}
+
+/* Exchange/Wallet pill */
+.dash__scope {
+    display: flex;
+    gap: 8px;
+    margin: 8px 0 10px;
+}
+
+.dash__scope button {
+    flex: 0 0 auto;
+    padding: 8px 14px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    background: #f6f6f6;
+    font-weight: 600;
+}
+
+.dash__scope .is-active {
+    background: #111;
+    color: #fff;
+}
+
+/* Top tabs */
+.dash__tabs {
+    display: flex;
+    gap: 18px;
+    padding: 10px 0 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.dash__tabs button {
+    background: transparent;
+    border: 0;
+    font-weight: 600;
+    color: #666;
+}
+
+.dash__tabs .is-active {
+    color: #111;
+    border-bottom: 2px solid #111;
+    padding-bottom: 6px;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, .03);
+}
+
+/* Balance block */
+.dash__balanceTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dash__actions {
+    display: flex;
+    gap: 10px;
+    color: #555;
+}
+
+.muted {
+    color: #7c7c7c;
+}
+
+.small {
+    font-size: 12px;
+}
+
+.up {
+    color: #14b08a;
+}
+
+.down {
+    color: #e23a3a;
+}
+
+.dash__numbers {
+    margin: 8px 0 10px;
+}
+
+.dash__btc .btc {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.dash__btc .unit {
+    margin-left: 6px;
+    color: #666;
+}
+
+.dash__cta {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid #e6e6e6;
+    background: #f4f5f6;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: #f2c200;
+    border-color: #f2c200;
+}
+
+.btn-outline {
+    background: #fff;
+}
+
+/* List header */
+.dash__listHead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 16px 0 8px;
+}
+
+.tabs-mini {
+    display: flex;
+    gap: 18px;
+}
+
+.tabs-mini button {
+    background: transparent;
+    border: 0;
+    font-weight: 700;
+    color: #888;
+}
+
+.tabs-mini .is-active {
+    color: #111;
+    position: relative;
+}
+
+.tabs-mini .is-active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 24px;
+    height: 2px;
+    background: #111;
+    border-radius: 2px;
+}
+
+.list-tools {
+    display: flex;
+    gap: 14px;
+    color: #666;
+}
+
+/* Asset rows */
+.dash__assets {
+    padding: 0;
+}
+
+.assetRow {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.assetRow:last-child {
+    border-bottom: 0;
+}
+
+.assetRow__left {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.assetRow__left img {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+}
+
+.assetRow__title {
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.assetRow__right {
+    text-align: right;
+}
+
+.assetRow__amount {
+    font-weight: 800;
+}
+
+.assetRow__actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-top: 8px;
+}

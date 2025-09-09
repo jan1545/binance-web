@@ -1,0 +1,151 @@
+:root {
+    --bg: #0f0f10;
+    --panel: #16171a;
+    --panel-weak: #1c1d21;
+    --text: #e7e7ea;
+    --muted: #a6a7ab;
+    --accent: #f0c200;
+    --border: #26282d;
+    --radius: 14px;
+}
+
+/* full-bleed background so you don’t see empty sides */
+.set-wrap {
+    min-height: 100vh;
+    width: 100%;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* sticky header like the app shots */
+.set-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 56px;
+    padding: 0 16px;
+    background: rgba(15, 16, 17, .9);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--border);
+}
+
+.set-header h1 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 auto 0 8px;
+}
+
+.set-header .back {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--panel-weak);
+    color: var(--text);
+}
+
+/* main content area – centers and controls max width */
+.set-main {
+    margin: 16px auto;
+    padding: 0 16px;
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 16px;
+}
+
+/* each card */
+.set-card {
+    background: linear-gradient(180deg, var(--panel-weak), var(--panel));
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px;
+    grid-column: span 6;
+    /* 2 columns on desktop */
+}
+
+.set-card h2 {
+    font-size: 13px;
+    letter-spacing: .2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 6px 6px 8px;
+}
+
+/* rows inside a card */
+.set-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.set-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 14px 12px;
+    border-radius: 12px;
+    background: #121316;
+    border: 1px solid var(--border);
+    color: var(--text);
+    text-align: left;
+    cursor: pointer;
+}
+
+.set-row:hover {
+    border-color: #2f3238;
+    background: #14161a;
+}
+
+.set-left {
+    font-size: 15px;
+}
+
+.set-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.chev {
+    color: var(--muted);
+    font-weight: 700;
+}
+
+/* mobile: stack cards one per row */
+@media (max-width: 900px) {
+    .set-main {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .set-card {
+        grid-column: span 6;
+    }
+}
+
+@media (max-width: 560px) {
+    .set-main {
+        grid-template-columns: repeat(4, 1fr);
+        padding: 0 12px;
+    }
+
+    .set-card {
+        grid-column: span 4;
+    }
+
+    .set-header {
+        height: 54px;
+        padding: 0 12px;
+    }
+
+    .set-row {
+        padding: 13px 10px;
+    }
+}

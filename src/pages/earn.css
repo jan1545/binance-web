@@ -1,0 +1,202 @@
+/* quick styling hooks – adjust to your theme */
+.earn-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.earn-head {
+    display: grid;
+    gap: 16px;
+}
+
+.tabs {
+    display: flex;
+    gap: 8px;
+}
+
+.tab {
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: #2a2f3a;
+    color: #ddd;
+    border: 1px solid #3a4150;
+}
+
+.tab.active {
+    background: #f3c200;
+    color: #111;
+    border-color: #f3c200;
+}
+
+.filters {
+    display: grid;
+    gap: 12px;
+}
+
+.token-filter {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.pill {
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid #3a4150;
+    background: #1f232d;
+    color: #cfd3dc;
+}
+
+.pill.active {
+    background: #333;
+    border-color: #888;
+}
+
+.search-line {
+    display: flex;
+    gap: 10px;
+}
+
+.search-line input {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #3a4150;
+    background: #12151c;
+    color: #e6ebf5;
+}
+
+.search-line select {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #3a4150;
+    background: #12151c;
+    color: #e6ebf5;
+}
+
+.products {
+    display: grid;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.product-card {
+    display: grid;
+    grid-template-columns: 1fr 120px 160px 220px;
+    gap: 12px;
+    align-items: center;
+    padding: 14px;
+    border: 1px solid #333a46;
+    border-radius: 12px;
+    background: #171b23;
+}
+
+.product-card .left .token {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #fff;
+}
+
+.product-card .left .sub {
+    color: #b3b9c6;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.product-card .left .sub .dot {
+    opacity: .5;
+}
+
+.product-card .label {
+    color: #9aa3b2;
+    font-size: .8rem;
+}
+
+.product-card .apy {
+    font-weight: 700;
+}
+
+.product-card .apy.up {
+    color: #1ecb7b;
+}
+
+.product-card .apy.down {
+    color: #ff4d4f;
+}
+
+.product-card .tvl {
+    color: #e6ebf5;
+    font-weight: 600;
+}
+
+.product-card .right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.product-card .right .type {
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: #2a2f3a;
+    color: #cfd3dc;
+    font-size: .8rem;
+}
+
+.product-card .right .type.locked {
+    background: #2f2540;
+}
+
+.product-card .right .type.liquidity {
+    background: #243a2f;
+}
+
+.product-card .actions {
+    display: flex;
+    gap: 8px;
+}
+
+.btn {
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-weight: 700;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.btn.primary {
+    background: #f3c200;
+    color: #111;
+}
+
+.btn.ghost {
+    background: transparent;
+    border-color: #3a4150;
+    color: #d0d6e2;
+}
+
+.muted {
+    color: #9aa3b2;
+}
+
+.small {
+    font-size: .85rem;
+}
+
+.loading,
+.empty {
+    padding: 18px;
+    text-align: center;
+    color: #cfd3dc;
+    background: #171b23;
+    border: 1px dashed #3a4150;
+    border-radius: 10px;
+}
+
+.earn-foot {
+    margin-top: 20px;
+    color: #8e97a6;
+}

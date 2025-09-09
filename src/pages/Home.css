@@ -1,0 +1,118 @@
+﻿/* Container */
+.coins {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #121316;
+    border: 1px solid #1f2126;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Header row */
+.coins-header {
+    display: grid;
+    grid-template-columns: 1fr 160px 110px;
+    gap: 12px;
+    padding: 12px 16px;
+    font-size: 13px;
+    color: #8f95a3;
+    background: #101114;
+    border-bottom: 1px solid #1f2126;
+}
+
+.coins-header .right {
+    text-align: right;
+}
+
+/* Rows */
+.coins-body {
+    display: block;
+}
+
+.coin-row {
+    display: grid;
+    grid-template-columns: 1fr 160px 110px;
+    gap: 12px;
+    align-items: center;
+    padding: 12px 16px;
+    border-bottom: 1px solid #1a1c21;
+}
+
+.coin-row:last-child {
+    border-bottom: none;
+}
+
+/* Cells */
+.coin-cell {
+    display: flex;
+    align-items: center;
+}
+
+.coin-asset {
+    gap: 10px;
+}
+
+.coin-icon {
+    width: 22px;
+    height: 22px;
+    display: block;
+    border-radius: 50%;
+}
+
+.coin-name {
+    display: flex;
+    gap: 6px;
+    align-items: baseline;
+}
+
+.coin-name .symbol {
+    color: #e5e7eb;
+    font-weight: 600;
+}
+
+.coin-name .name {
+    color: #9aa0ab;
+    font-size: 12px;
+}
+
+/* Right columns */
+.coin-price {
+    justify-content: flex-end;
+    width: 100%;
+    color: #dfe3ea;
+}
+
+.coin-change {
+    justify-content: flex-end;
+    width: 100%;
+    font-weight: 600;
+}
+
+.coin-change.up {
+    color: #15b169;
+}
+
+.coin-change.down {
+    color: #e24c4c;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    .coins-header {
+        grid-template-columns: 1fr 120px 80px;
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+
+    .coin-row {
+        grid-template-columns: 1fr 120px 80px;
+        padding: 10px 12px;
+    }
+
+    .coin-name .name {
+        display: none;
+    }
+
+    /* keep it tight on phones */
+}

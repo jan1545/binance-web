@@ -1,0 +1,234 @@
+.futures-container {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #000;
+    min-height: 100vh;
+    padding: 10px;
+}
+
+.futures-tabs {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10px;
+}
+
+.tab {
+    padding: 6px 12px;
+    border: none;
+    background: #eee;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: #000;
+    color: #fff;
+}
+
+.futures-alert {
+    background: #fff4e5;
+    color: #333;
+    border: 1px solid #f0c36d;
+    padding: 10px;
+    font-size: 13px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.order-form {
+    background: #fafafa;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.order-field {
+    margin-bottom: 10px;
+}
+
+.order-field input,
+.order-field select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.order-options {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.leverage-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #eee;
+    padding: 6px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.order-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.buy-btn {
+    background: #00c087;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    width: 48%;
+    cursor: pointer;
+}
+
+.sell-btn {
+    background: #f6465d;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    width: 48%;
+    cursor: pointer;
+}
+
+.futures-footer-tabs {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0 10px;
+}
+
+.footer-alert {
+    font-size: 12px;
+    color: #555;
+    text-align: center;
+}
+
+.bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    background: #fafafa;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.markets-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.markets-table th {
+    background: #101010;
+    color: #fff;
+    text-align: left;
+    padding: 10px;
+}
+
+.markets-table td {
+    padding: 10px;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.markets-table tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+    cursor: pointer;
+}
+
+.trade-box {
+    background: #0d0d0d;
+    padding: 20px;
+    border-radius: 8px;
+    width: 350px;
+}
+
+.trade-box h3 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.trade-box button {
+    width: 48%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.trade-box .buy-btn {
+    background: #02c076;
+    /* Binance green */
+    color: #fff;
+}
+
+.trade-box .sell-btn {
+    background: #f6465d;
+    /* Binance red */
+    color: #fff;
+}
+
+.trade-box .buy-btn:hover,
+.trade-box .sell-btn:hover {
+    opacity: 0.9;
+}
+
+@keyframes flash-green {
+    from {
+        background: rgba(2, 192, 118, 0.3);
+    }
+
+    to {
+        background: transparent;
+    }
+}
+
+@keyframes flash-red {
+    from {
+        background: rgba(246, 70, 93, 0.3);
+    }
+
+    to {
+        background: transparent;
+    }
+}
+
+.price-up {
+    animation: flash-green 0.5s;
+}
+
+.price-down {
+    animation: flash-red 0.5s;
+}
+
+.header {
+    background: #0b0b0b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.header nav a {
+    color: #aaa;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.header nav a:hover {
+    color: #fff;
+}
